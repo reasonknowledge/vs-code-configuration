@@ -1,0 +1,285 @@
+{
+  "emmet.showSuggestionsAsSnippets": true,
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "vue": "html",
+    "vue-html": "html"
+  },
+  "tailwindCSS.emmetCompletions": true,
+  "tailwindCSS.includeLanguages": {
+    "vue": "html"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    [
+      "class\\s*=\\s*\"([^\"]+)\"",
+      "\"([^\"]+)\""
+    ]
+  ],
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "vscode-edge-devtools.webhint": false,
+
+  "volar.completion.preferredTagNameCase": "kebab",
+  "volar.takeOverMode.enabled": true,
+  "editor.suggestSelection": "first",
+  "editor.suggest.filterGraceful": true,
+  "editor.suggest.localityBonus": true,
+  "html-css-class-completion.CSSLanguages": ["css", "sass", "scss"],
+  "workbench.startupEditor": "none",
+  "files.autoSave": "afterDelay",
+  "terminal.integrated.env.windows": {},
+  "console-ninja.featureSet": "Community",
+  "editor.suggest.showIcons": false,
+  "cmake.configureOnOpen": true,
+  "git.openRepositoryInParentFolders": "never",
+  "workbench.iconTheme": "material-icon-theme",
+  "dart.flutterSdkPath": "C:\\src\\flutter\\flutter",
+  "liveServer.settings.donotShowInfoMsg": true,
+  "workbench.settings.applyToAllProfiles": [
+
+  
+  ],
+  "files.associations": {
+    "*.jsx": "javascriptreact",
+    "*.tsx": "typescriptreact",
+    "*.vue": "vue"
+  },
+  "typescript.preferences.includePackageJsonAutoImports": "on",
+  "js/ts.implicitProjectConfig.experimentalDecorators": true,
+  "typescript.preferences.autoImportFileExcludePatterns": ["asset"],
+  "lldb.suppressUpdateNotifications": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.formatOnType": true,
+  "search.useGlobalIgnoreFiles": true,
+  "python.globalModuleInstallation": true,
+  "workbench.tree.indent": 6,
+  "explorer.compactFolders": true,
+  "editor.detectIndentation": false,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "prettier.printWidth": 150,
+  "prettier.tabWidth": 2,
+  "prettier.useTabs": false,
+  "prettier.semi": false,
+  "prettier.singleQuote": true,
+  "prettier.trailingComma": "es5",
+  "prettier.singleAttributePerLine": false,
+
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.tabSize": 2
+  },
+
+  /* 🔥 PYTHON FIXED 🔥 */
+  "python.defaultInterpreterPath": "c:\\Users\\asus\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+
+  "python.analysis.extraPaths": ["C:\\Reason\\FlaskmysqlORM\\app"],
+  "python.autoComplete.extraPaths": ["C:\\Reason\\FlaskmysqlORM\\app"],
+
+
+  
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.autopep8",
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false
+  },
+
+  "python.formatting.provider": "autopep8",
+  "python.formatting.autopep8Args": ["--max-line-length", "150"],
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+
+  "workbench.colorTheme": "Azure Shades – Chingu Community",
+  "workbench.settings.useSplitJSON": true,
+  "volar.codeLens.pugTools": true,
+  "volar.autoCompleteRefs": true,
+  "files.exclude": {
+    "**/.git": false,
+    "**/.svn": false
+  },
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "typescriptreact": false
+  },
+  "github.copilot.chat.useProjectTemplates": false,
+  "github.copilot.chat.agent.thinkingTool": true,
+  "github.copilot.chat.editor.temporalContext.enabled": true,
+  "github.copilot.chat.edits.temporalContext.enabled": true,
+  "github.copilot.chat.generateTests.codeLens": true,
+  "github.copilot.chat.newWorkspaceCreation.enabled": false,
+  "github.copilot.nextEditSuggestions.enabled": false,
+
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk",
+      "command": "latexmk",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-pdf",
+        "-shell-escape",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ],
+      "env": {}
+    },
+    {
+      "name": "lualatexmk",
+      "command": "latexmk",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-lualatex",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ],
+      "env": {}
+    },
+    {
+      "name": "xelatexmk",
+      "command": "latexmk",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-xelatex",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ],
+      "env": {}
+    },
+    {
+      "name": "latexmk_rconly",
+      "command": "latexmk",
+      "args": ["%DOC%"],
+      "env": {}
+    },
+    {
+      "name": "pdflatex",
+      "command": "pdflatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOC%"
+      ],
+      "env": {}
+    },
+    {
+      "name": "bibtex",
+      "command": "bibtex",
+      "args": ["%DOCFILE%"],
+      "env": {}
+    },
+    {
+      "name": "rnw2tex",
+      "command": "Rscript",
+      "args": [
+        "-e",
+        "knitr::opts_knit$set(concordance = TRUE); knitr::knit('%DOCFILE_EXT%')"
+      ],
+      "env": {}
+    },
+    {
+      "name": "jnw2tex",
+      "command": "julia",
+      "args": [
+        "-e",
+        "using Weave; weave(\"%DOC_EXT%\", doctype=\"tex\")"
+      ],
+      "env": {}
+    },
+    {
+      "name": "jnw2texminted",
+      "command": "julia",
+      "args": [
+        "-e",
+        "using Weave; weave(\"%DOC_EXT%\", doctype=\"texminted\")"
+      ],
+      "env": {}
+    },
+    {
+      "name": "pnw2tex",
+      "command": "pweave",
+      "args": ["-f", "tex", "%DOC_EXT%"],
+      "env": {}
+    },
+    {
+      "name": "pnw2texminted",
+      "command": "pweave",
+      "args": ["-f", "texminted", "%DOC_EXT%"],
+      "env": {}
+    },
+    {
+      "name": "tectonic",
+      "command": "tectonic",
+      "args": ["--synctex", "--keep-logs", "--print", "%DOC%.tex"],
+      "env": {}
+    }
+  ],
+  "json.schemas": [],
+  "chat.commandCenter.enabled": false,
+  "java.project.encoding": "setDefault",
+  "vetur.format.defaultFormatter.html": "prettier",
+  "vetur.format.defaultFormatter.js": "prettier",
+  "vetur.format.defaultFormatterOptions": {
+    "prettier": {
+      "printWidth": 150,
+      "singleQuote": true,
+      "semi": false,
+      "tabWidth": 2
+    }
+  },
+  "vue.experimental.templateRefSugar": true,
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "latexindent.executable": "latexindent",
+  "editor.suggest.snippetsPreventQuickSuggestions": true,
+  "editor.suggest.showSnippets": false,
+  "[snippets]": {
+    "editor.defaultFormatter": null
+  },
+  "terminal.integrated.initialHint": false,
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "latex-workshop.intellisense.biblatexJSON.replace": {
+  
+
+  },
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe"
+    },
+    "Command Prompt": {
+      "path": [
+        "${env:windir}\\Sysnative\\cmd.exe",
+        "${env:windir}\\System32\\cmd.exe"
+      ],
+      "args": [],
+      "icon": "terminal-cmd"
+    },
+    "Git Bash": {
+      "source": "Git Bash",
+      "icon": "terminal-git-bash"
+    }
+  }
+}
